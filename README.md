@@ -16,8 +16,9 @@ Open http://127.0.0.1:8000.
 - `assets/css/style.css`: responsive reading grid, light/dark palettes, and print styles.
 - `assets/js/main.js`: theme controls and retained Chinese/Japanese translation data. Professional copy stays the same across light/dark appearances.
 - `assets/Zirui_Wang_Resume.pdf`: downloadable résumé.
-- `papers/when-which-and-what-to-fork/index.html`: the paper's own page with abstract, publication record, and BibTeX. It links to arXiv for the full text and deliberately carries no `citation_*` meta tags and no self-hosted PDF, so Google Scholar lists the arXiv and ACM versions instead of this site.
-- `sitemap.xml` and `robots.txt`: list the homepage and the paper page for search engines. Add new pages to the sitemap.
+- `assets/when-which-and-what-to-fork.pdf`: the SoCC 2026 paper (CC BY 4.0). Kept only so links that already point at it keep working; it is blocked in `robots.txt`, left out of the sitemap, and not linked from any page. Do not link to it; link to arXiv.
+- `papers/when-which-and-what-to-fork/index.html`: the paper's own page with abstract, publication record, and BibTeX. It links to arXiv for the full text and deliberately carries no `citation_*` meta tags, so Google Scholar lists the arXiv and ACM versions instead of this site.
+- `sitemap.xml` and `robots.txt`: list the homepage and the paper page for search engines, and block the paper PDF from crawlers. Add new pages to the sitemap.
 - `404.html`: matching not-found page.
 
 The complete English content works without JavaScript. The footer pairs “Ad Astra” with the theme switch, which appears when JavaScript is available. Theme follows the system until explicitly changed and persists locally. The page stays in English without a language selector. No motion is required to read content.

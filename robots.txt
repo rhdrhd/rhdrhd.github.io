@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# The paper PDF stays online so existing links keep working, but crawlers
+# (Google Scholar included) should not index it; arXiv is the public copy.
+Disallow: /assets/when-which-and-what-to-fork.pdf
 
 Sitemap: https://zirui-w.com/sitemap.xml
